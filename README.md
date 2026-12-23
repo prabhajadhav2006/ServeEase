@@ -1,16 +1,27 @@
 # ServeEase – Local Home Service Marketplace
 
-\<p align="center">   \<img src="public/serveease-logo.svg" alt="ServeEase Logo" width="260" /> \</p>
+<p align="center">
+  <img src="public/images/serveease-logo.svg" alt="ServeEase Logo" width="260" />
+</p>
 
-\<p align="center">   \*\*Find local help. Make everyday life easier.\*\*   \<br />   A responsive home service marketplace frontend prototype for Dhule, Maharashtra. \</p>
+<p align="center">
+  <strong>Find local help. Make everyday life easier.</strong>
+  <br />
+  A responsive home service marketplace frontend prototype for Dhule, Maharashtra.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
 
-\<p align="center">
-&#x20; \*\*Frontend Prototype\*\* \&nbsp; • \&nbsp;
-&#x20; \*\*Dhule, Maharashtra\*\* \&nbsp; • \&nbsp;
-&#x20; \*\*Responsive Design\*\*
-\</p>
+<p align="center">
+  <strong>Frontend Prototype</strong> &nbsp; • &nbsp;
+  <strong>Dhule, Maharashtra</strong> &nbsp; • &nbsp;
+  <strong>Responsive Design</strong>
+</p>
 
 ---
 
